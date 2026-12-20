@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UNDEFINED | 현대미술 전시회</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <main class="website">
+
+    
+
+
+<!-- HOME -->
+<section id="home" class="page active">
+    <img src="HOME_PC.png" alt="UNDEFINED 전시회 메인">
+
+    <button class="video-play-btn" aria-label="전시 영상 재생">
+        <span></span>
+    </button>
+
+    <button class="hotspot home-detail"
+        data-page="exhibition"
+        aria-label="전시 자세히 보기"></button>
+
+    <button class="hotspot about-detail"
+        data-page="exhibition"
+        aria-label="전시 소개 자세히 보기"></button>
+</section>
+
+            <button class="hotspot home-detail"
+                data-page="exhibition"
+                aria-label="전시 자세히 보기"></button>
+
+            <button class="hotspot about-detail"
+                data-page="exhibition"
+                aria-label="전시 소개 자세히 보기"></button>
+        </section>
+
+        <!-- EXHIBITION -->
+        <section id="exhibition" class="page">
+            <img src="HOME_PC1.png" alt="전시 작품 소개">
+        </section>
+
+        <!-- INFO -->
+        <section id="info" class="page">
+            <img src="HOME_PC2.png" alt="전시 관람 안내">
+        </section>
+
+        <!-- 공통 메뉴 -->
+        <header class="header">
+            <button class="logo" data-page="home">
+                UNDEFINED
+            </button>
+
+            <nav class="gnb">
+                <button data-page="home" class="active">
+                    HOME
+                </button>
+                <button data-page="exhibition">
+                    EXHIBITION
+                </button>
+                <button data-page="info">
+                    INFO
+                </button>
+            </nav>
+
+            <button class="menu-btn"
+                aria-label="메뉴 열기"
+                aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </header>
+
+    </main>
+
+    <!-- 전체 메뉴 -->
+    <aside class="menu-panel">
+        <button class="close-btn" aria-label="메뉴 닫기">×</button>
+
+        <p>UNDEFINED EXHIBITION</p>
+
+        <button data-page="home">HOME</button>
+        <button data-page="exhibition">EXHIBITION</button>
+        <button data-page="info">INFO</button>
+    </aside>
+
+</body>
+</html>
+
+<div id="videoModal" class="video-modal">
+    <div class="video-modal-inner">
+        <button class="video-close" aria-label="영상 닫기">×</button>
+
+        <video id="exhibitionVideo" controls playsinline>
+            <source src="./videos/exhibition.mp4" type="video/mp4">
+        </video>
+    </div>
+</div>
+
+</body>
+</html>
